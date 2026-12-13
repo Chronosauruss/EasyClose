@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Easy Close by Chronosauruss. Press E again to close.">
+<rect width="1000" height="270" fill="#ffffff"/>
+<g fill="#15181d" font-family="Arial, Liberation Sans, sans-serif">
+<g transform="translate(66 53)" fill="none" stroke="#15181d" stroke-width="4"><path d="M10 -9 A13.5 13.5 0 1 0 10 9"/><path d="M0 -7 V0 L6 3" stroke-width="2.6"/></g>
+<text x="94" y="58" font-size="14" font-weight="bold" letter-spacing="3">CHRONOSAURUSS</text>
+<text x="48" y="159" font-size="85" letter-spacing="-4" font-weight="bold">Easy Close</text>
+<text x="53" y="212" fill="#545d68" font-size="25">Press E again to close.</text>
+<g transform="translate(691 17) rotate(-9 115 115)">
+<rect x="26" y="33" width="184" height="184" rx="38" fill="#e1e4e9" stroke="#a9b0ba" stroke-width="2"/>
+<rect x="26" y="16" width="184" height="181" rx="38" fill="#fafbfc" stroke="#a9b0ba" stroke-width="2"/>
+<rect x="40" y="30" width="156" height="153" rx="29" fill="white" stroke="#e0e3e7" stroke-width="2"/>
+<path d="M148 70 H91 V143 H148 M91 106 H138" fill="none" stroke="#16191d" stroke-width="13"/>
+</g></g></svg>
